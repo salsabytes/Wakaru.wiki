@@ -2,18 +2,18 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Login & Pairing](Login-and-Pairing)
- 
-**📖 Pakai Wakaru**
-- [Daftar Perintah](Commands)
+
+**📖 Using Wakaru**
+- [Commands](Commands)
 - [AI Brain](AI-Brain)
 - [Downloaders](Downloaders)
-- [Sticker](Stickers)
- 
-**⚙️ Konfigurasi**
+- [Stickers](Stickers)
+
+**⚙️ Configuration**
 - [Configuration](Configuration)
-- [Update & Rollback](Updating)
+- [Updating](Updating)
 - [Troubleshooting](Troubleshooting)
- 
-**🧩 Extend**
-- [Tambah Perintah Baru](Adding-a-Command)
-- [Arsitektur & Scrapers](Architecture)
+
+**🧩 Extending**
+- [Adding a Command](Adding-a-Command)
+- [Architecture & Scrapers](Architecture)
